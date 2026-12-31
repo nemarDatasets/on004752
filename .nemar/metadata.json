@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Dataset of intracranial EEG, scalp EEG and beamforming sources from epilepsy patients performing a verbal working memory task",
-  "description": "This dataset contains simultaneously recorded scalp EEG and intracranial EEG (depth electrodes) from fifteen epilepsy patients undergoing intracranial monitoring while performing a modified Sternberg verbal working memory task. Encoding, maintenance, and recall are temporally separated. It includes electrode MNI coordinates with anatomical labels, trial-level behavioral information, and LCMV beamforming-reconstructed virtual sensor data for several cortical regions. The data support studies of working memory, connectivity, and replay of memory items.",
-  "methods_description": "Scalp EEG (10-20 system) and depth-electrode iEEG were recorded simultaneously in epilepsy patients performing a modified Sternberg task, with ~50 trials per session across multiple sessions. Virtual EEG sensors were reconstructed with LCMV beamforming at specific brain regions (e.g., auditory cortex, DLPFC, OFC, PPC, V1). Data were converted to BIDS using bids-starter-kid and custom Matlab scripts.",
+  "description": "This dataset contains simultaneous scalp EEG and intracranial EEG (depth electrodes) recorded from fifteen epilepsy patients undergoing presurgical monitoring while they performed a modified Sternberg verbal working memory task. It separates encoding, maintenance and recall, and includes MNI coordinates and anatomical labels of intracranial electrodes, trial-level behavioral information, and LCMV beamforming-derived virtual sensor data for regions such as auditory, prefrontal, parietal and visual cortex. The data support investigations of working memory, connectivity analysis and replay of memory items.",
+  "methods_description": "Scalp EEG (10-20 system) and depth-electrode iEEG were recorded simultaneously in multiple sessions of ~50 trials per subject during a modified Sternberg task. Virtual sensor time series were reconstructed from EEG using LCMV beamforming at specific brain regions. Data were converted to BIDS using bids-starter-kid and custom Matlab scripts.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -39,18 +39,24 @@
       "term": "scalp EEG"
     },
     {
-      "term": "working memory"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "beamforming"
     },
     {
       "term": "Sternberg task"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "depth electrodes"
     }
   ],
   "related_identifiers": [
@@ -109,11 +115,11 @@
   ],
   "formats": [
     ".edf",
+    ".gz",
     ".json",
     ".mat",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "c6b804a1784847af8379da1435e21c5161214394b423e3b5b855b96a56fbf5f6"
+  "source_hash": "87b9837c6ea4b051ed84a523d2014d44ce22082d0a442864ea310b17d3bde776"
 }
